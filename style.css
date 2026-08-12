@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    color: #1e293b;
+    background-color: #fdfdfd;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 5rem;
+}
+
+header h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #0b2545;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.home {
+    text-decoration: none;
+    color: #475569;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.home:hover {
+    color: #0b2545;
+}
+
+.btn {
+    background-color: #0b5c9c;
+    color: #ffffff;
+    border: none;
+    padding: 0.6rem 1.4rem;
+    border-radius: 50px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: #084373;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 5rem;
+    min-height: calc(100vh - 100px);
+    background: radial-gradient(circle at 60% 40%, #e0f2fe 0%, #ffffff 65%);
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.hero-title {
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #0b2545;
+    line-height: 1.15;
+    margin-bottom: 1.2rem;
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.btn-browse {
+    display: inline-block;
+    background-color: #008779;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.85rem 1.8rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 135, 121, 0.25);
+    transition: background-color 0.2s;
+}
+
+.btn-browse:hover {
+    background-color: #006f64;
+}
+
+.image {
+    width: 45%;
+    max-width: 640px;
+}
+
+.image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 24px;
+}
+
+@media (max-width: 980px) {
+    .hero {
+        flex-direction: column;
+        padding: 2rem 2rem;
+    }
+
+    .image {
+        width: 100%;
+        max-width: 100%;
+    }
+}
